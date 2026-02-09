@@ -1,0 +1,15 @@
+body{  display: flex;
+align-items: center;
+justify-content: center;
+transition: backgroundcolor 0.5s;
+}
+.main{
+text-align: center;
+
+}
+.btn{
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 20px;
+}
